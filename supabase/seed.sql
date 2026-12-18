@@ -192,7 +192,7 @@ on conflict (slug) do nothing;
 insert into public.site_settings (id, studio_name, logo_text, email, phone, address, opening_hours, maps_url, instagram_url, facebook_url, pinterest_url, linkedin_url, footer_tagline, footer_text, copyright_text, header_cta_label, header_cta_href, seo_title, seo_description, seo_image) values
   ('c7d54186-34c1-4447-ac1e-50eb33524417', 'TEJ DESIGN STUDIO', 'tej.', 'hello@example.com', '+00 00000 00000', '101 Sample Street, Design District, Your City 000000', 'Monday to Friday, 10:00 – 18:00', 'https://www.google.com/maps', 'https://www.instagram.com/', 'https://www.facebook.com/', 'https://www.pinterest.com/', 'https://www.linkedin.com/', 'tej –
 a design
-studio.', 'New work, site visits and things we are looking at.', '© {year} TEJ DESIGN STUDIO. All rights reserved.', 'Start a project', '/contact', 'TEJ DESIGN STUDIO', 'Architecture and interior design studio creating homes, workplaces, hospitality and retail spaces.', '/demo/hero-1.jpg')
+studio.', 'New work, site visits and things we are looking at.', '© {year} TEJ DESIGN STUDIO. All rights reserved.', 'Start a project', '/contact', 'TEJ DESIGN STUDIO', 'Architecture and interior design studio creating homes, workplaces, hospitality and retail spaces.', '/og-image.jpg')
 on conflict (singleton) do nothing;
 
 insert into public.navigation (id, label, href, sort_order, is_active) values
