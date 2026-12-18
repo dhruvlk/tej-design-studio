@@ -1,4 +1,4 @@
-# TEJ DESIGN STUDIO
+# TEJ DESIGN STUDIO  
 
 Public website and content management panel for an architecture and interior design studio.
 Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, GSAP and Supabase (Auth, Postgres, Storage).
@@ -32,7 +32,6 @@ Set the environment variable `E2E_SUBMIT=1` to also send one real enquiry to the
 No service-role or secret key is needed, and none should be added.
 
 ## Set up Supabase
-
 The connected project already has the schema, security rules, storage bucket and starter content. For a new project:
 
 ```bash
